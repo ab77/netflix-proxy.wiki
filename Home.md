@@ -5,6 +5,7 @@ See a full list of articles (`pages`) on the right-hand side.
 Some common issues:
 ```
 * Doesn't work on my <insert device name here>: does your device support SNI, check https://sni.velox.ch/
+* Still doesn't work: check your clock, make sure it is synchronised with something accurate (e.g. your iPhone)
 * All Internet is down: maybe your public IP has changed, update iptables rules on the VPS
 * Netflix says I am using a proxy: go to http://ipinfo.io/ and make sure you VPS IP is displayed
 * Netflix still says I am using a proxy: make sure you've built your VPS with IPv6 enabled
