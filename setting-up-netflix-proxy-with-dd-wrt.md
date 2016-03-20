@@ -31,8 +31,8 @@ We can route all traffic to 8.8.8.8 and 8.8.4.4 using iptables.
 
 Go to `Administration > Commands`
 In Commands copy and paste this and put in your proxies ip.
-    `iptables -t nat -A PREROUTING -d 8.8.8.8 -j DNAT --to-destination youproxiesiphere`
-    `iptables -t nat -A PREROUTING -d 8.8.4.4 -j DNAT --to-destination youproxiesiphere`
+     iptables -t nat -A PREROUTING -d 8.8.8.8 -j DNAT --to-destination youproxiesiphere
+     iptables -t nat -A PREROUTING -d 8.8.4.4 -j DNAT --to-destination youproxiesiphere
 
 Now click on 'Run Commands" and then click on "Save Firewall"
 
