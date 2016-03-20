@@ -27,7 +27,7 @@ Click 'Apply Settings', then Click 'Save'
 
 Notice I included an ip for secure.hulu.com, this is a useful IP that solves issues some people might be having logging into hulu from some devices such as android.
 Speaking of devices, Some devices have a hardcoded DNS, for example the chromecast and Roku.
-We can route all traffic to 8.8.8.8 and 8.8.4.4 using iptables.
+We can redirect all traffic to 8.8.8.8 and 8.8.4.4 using iptables.
 
 Go to `Administration > Commands`
 In Commands copy and paste this and put in your proxies ip.
