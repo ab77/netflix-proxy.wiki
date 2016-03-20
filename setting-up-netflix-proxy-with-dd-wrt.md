@@ -36,4 +36,4 @@ In Commands copy and paste this and put in your proxies ip.
 
 Now click on 'Run Commands" and then click on "Save Firewall"
 
-This can also be done via the terminal by using ssh, if you have a good router then you do not need dd-wrt.
+This can also be done via the terminal by using ssh, if you have a good router then you do not necessarily need a dd-wrt compatible router.
