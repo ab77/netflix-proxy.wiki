@@ -11,7 +11,7 @@ In 'Additional DNSMasq Options' you need to set up what dns you want selected do
 
 The correct syntax for this is as follows
 
-    `strict-order
+    strict-order
     log-queries
     server=/secure.hulu.com/208.67.222.222
     server=/hulu.com/youproxiesiphere
@@ -21,7 +21,7 @@ The correct syntax for this is as follows
     server=/nflximg.net/youproxiesiphere
     server=/netflix.com/youproxiesiphere
     server=/nflxext.com/youproxiesiphere
-    server=/amazon.com/youproxiesiphere`
+    server=/amazon.com/youproxiesiphere
 
 Click 'Apply Settings', then Click 'Save'
 
@@ -35,3 +35,5 @@ In Commands copy and paste this and put in your proxies ip.
     `iptables -t nat -A PREROUTING -d 8.8.4.4 -j DNAT --to-destination youproxiesiphere`
 
 Now click on 'Run Commands" and then click on "Save Firewall"
+
+This can also be done via the terminal by using ssh, if you have a good router then you do not need dd-wrt.
