@@ -10,17 +10,18 @@ Scroll down to DNSmasq and make sure it is enabled
 In 'Additional DNSMasq Options' you need to set up what dns you want selected domains to use.
 
 The correct syntax for this is as follows
-`strict-order
-log-queries
-server=/secure.hulu.com/208.67.222.222
-server=/hulu.com/youproxiesiphere
-server=/ipinfo.io/youproxiesiphere
-server=/nflxvideo.net/youproxiesiphere
-server=/netflix.com/youproxiesiphere
-server=/nflximg.net/youproxiesiphere
-server=/netflix.com/youproxiesiphere
-server=/nflxext.com/youproxiesiphere
-server=/amazon.com/youproxiesiphere`
+
+    `strict-order
+    log-queries
+    server=/secure.hulu.com/208.67.222.222
+    server=/hulu.com/youproxiesiphere
+    server=/ipinfo.io/youproxiesiphere
+    server=/nflxvideo.net/youproxiesiphere
+    server=/netflix.com/youproxiesiphere
+    server=/nflximg.net/youproxiesiphere
+    server=/netflix.com/youproxiesiphere
+    server=/nflxext.com/youproxiesiphere
+    server=/amazon.com/youproxiesiphere`
 
 Click 'Apply Settings', then Click 'Save'
 
@@ -30,7 +31,7 @@ We can route all traffic to 8.8.8.8 and 8.8.4.4 using iptables.
 
 Go to `Administration > Commands`
 In Commands copy and paste this and put in your proxies ip.
-`iptables -t nat -A PREROUTING -d 8.8.8.8 -j DNAT --to-destination youproxiesiphere`
-`iptables -t nat -A PREROUTING -d 8.8.4.4 -j DNAT --to-destination youproxiesiphere`
+    `iptables -t nat -A PREROUTING -d 8.8.8.8 -j DNAT --to-destination youproxiesiphere`
+    `iptables -t nat -A PREROUTING -d 8.8.4.4 -j DNAT --to-destination youproxiesiphere`
 
 Now click on 'Run Commands" and then click on "Save Firewall"
