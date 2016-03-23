@@ -13,6 +13,6 @@ Some common issues:
 * Netflix still says I am using a proxy: try in a web browser (i.e. Chrome)
 * Netflix still says I am using a proxy!: logout, clear browser cookies, content-license and cached images files, log back in and create a new Netflix profile
 * Netflix still says I am using a proxy!!: try a different hosting provider
-* Netflix still says I am using a proxy!!!: I give up know, sorry :)
+* Netflix still says I am using a proxy!!!: I give up, sorry :)
 ```
 If you have any questions/issues, please open an [issue](https://github.com/ab77/netflix-proxy/issues/new), contact me [privately](http://stackoverflow.com/questions/12686545/how-to-leave-a-message-for-github-com-user/12687679#12687679) or join `#netflix-proxy` on [freenode](https://webchat.freenode.net/?channels=netflix-proxy).
