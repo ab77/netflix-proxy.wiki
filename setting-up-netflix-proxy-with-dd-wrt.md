@@ -34,8 +34,6 @@ In Commands copy and paste this and put in your proxies ip, this should even wor
 
       iptables -t nat -A PREROUTING -d 8.8.8.8 -j DNAT --to-destination youproxiesiphere
       iptables -t nat -A PREROUTING -d 8.8.4.4 -j DNAT --to-destination youproxiesiphere
-      iptables -t nat -A PREROUTING -d 8.8.8.8 -j DNAT --to-destination youproxiesiphere
-      iptables -t nat -A PREROUTING -d 8.8.4.4 -j DNAT --to-destination youproxiesiphere
       iptables -t nat -A PREROUTING -d 23.246.0.0 -j DNAT --to-destination youproxiesiphere
       iptables -t nat -A PREROUTING -d 209.244.0.3 -j DNAT --to-destination youproxiesiphere
       iptables -t nat -A PREROUTING -d 108.175.0.0 -j DNAT --to-destination youproxiesiphere
