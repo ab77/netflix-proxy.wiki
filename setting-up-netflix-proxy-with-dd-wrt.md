@@ -26,8 +26,9 @@ The correct syntax for this is as follows
 Click 'Apply Settings', then Click 'Save'
 
 Notice I included an ip for secure.hulu.com, this is a useful IP that solves issues some people might be having logging into hulu from some devices such as android, roku and chromecast.
-Speaking of devices, Some devices have a hardcoded DNS, for example the chromecast and Roku.
-We can redirect all DNS queries to unauthorised DNS servers such as 8.8.8.8 and 8.8.4.4 using iptables, we will redirect the queries to the dd-wrt router so that DNSmasq can do its thing.
+
+Some devices and apps have a hardcoded DNS, for example the chromecast, Roku and android app.
+We can redirect all DNS queries to unauthorised DNS servers such as 8.8.8.8 and 8.8.4.4 using iptables, we will redirect the queries to the DNS server on the dd-wrt router so that DNSmasq can do its thing and forward it to our 'smart dns'.
 
 Go to `Administration > Commands`
 
@@ -36,4 +37,4 @@ In Command copy and past the following, this should work for "tagged" accounts.
       iptables -t nat -A PREROUTING -i br0 -p udp --dport 53 -j DNAT --to yourddwrtrouterIPhere
       iptables -t nat -A PREROUTING -i br0 -p tcp --dport 53 -j DNAT --to yourddwrtrouterIPhere
 
-This can also be done via the terminal by using ssh, if you have a good router then you do not necessarily need a dd-wrt compatible router, a lot of non dd-wrt routers use DNSmasq and iptables but you have to access it via the CLI.
+This can also be done via the terminal by using ssh, if you have a good router then you do not necessarily need a dd-wrt compatible router, a lot of non dd-wrt routers use DNSmasq and iptables but you may have to access it via the CLI.
