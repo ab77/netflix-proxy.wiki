@@ -1,3 +1,5 @@
+NOTE: This can also be done via the terminal by using ssh, if you have a good router then you do not necessarily need a dd-wrt compatible router, a lot of non dd-wrt routers can use DNSmasq and iptables but you may have to access these advanced settings via ssh/telnet.
+
 Changing your routers DNS settings so that all traffic goes through your proxy is far from ideal and can slow you down in some cases. 
 
 Here is how to make only selected domains go through your proxy if you have dd-wrt.
@@ -37,4 +39,10 @@ In Command copy and past the following, this should work for "tagged" accounts.
       iptables -t nat -A PREROUTING -i br0 -p udp --dport 53 -j DNAT --to yourddwrtrouterIPhere
       iptables -t nat -A PREROUTING -i br0 -p tcp --dport 53 -j DNAT --to yourddwrtrouterIPhere
 
-This can also be done via the terminal by using ssh, if you have a good router then you do not necessarily need a dd-wrt compatible router, a lot of non dd-wrt routers use DNSmasq and iptables but you may have to access it via the CLI.
+And now you should be good to go.
+
+--------------------------------------------------
+Regarding non dd-wrt routers.
+You might find the dnsmasq configuration file in /etc/dnsmasq.conf or /tmp/dnsmasq.conf
+You might need to make some changes to /etc/resolv.conf to get dnsmasq working correctly.
+There is plenty of documentation for using iptables and dnsmasq on the internet.
