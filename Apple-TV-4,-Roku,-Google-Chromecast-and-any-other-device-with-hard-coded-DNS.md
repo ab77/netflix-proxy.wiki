@@ -4,7 +4,7 @@ To get these devices to respect your overrides, simply add a static route for ea
 
 Alternatively, if you have a more sophisticated router with firewall capability, you may be able to selectively block access to these IPs from specific devices only.
 
-For Netflix, you'll also have to block direct access to their media servers, which are current;ly lited below, but may change over time (get your `tcpdump` out):
+For Netflix, you'll also have to block direct access to their media servers, which are currently listed below, but may change over time (get your `tcpdump` out):
 ```
 108.175.32.0/20
 198.38.96.0/19
